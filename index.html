@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atelier 44 Residences</title>
+  <meta name="description" content="Effortless lock-up-and-go living—morning coffee, remote work, and rooftop sunsets steps away." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600&family=DM+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand-mark" aria-current="page">Atelier 44 Residences</a>
+      <nav class="header-nav" aria-label="Primary Navigation">
+        <a href="./life-in-the-precinct.html">Life in the Precinct</a>
+        <a href="./residences.html">Residences</a>
+        <a href="./penthouse-collection.html">Penthouse Collection</a>
+        <a href="./ownership-yield.html">Ownership &amp; Yield</a>
+      </nav>
+      <div class="header-actions">
+        <a href="#show-apartment-visit" class="btn-pill header-cta">Book Viewing</a>
+        <button type="button" class="mobile-menu-btn" data-menu-open aria-expanded="false" aria-controls="mobile-nav-drawer">
+          <span>Menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-nav-drawer" class="mobile-drawer" data-mobile-drawer aria-hidden="true">
+    <div class="header-inner">
+      <a href="./index.html" class="brand-mark">Atelier 44 Residences</a>
+      <button type="button" class="type-micro text-alabaster" data-menu-close>Close</button>
+    </div>
+    <nav class="mobile-drawer-links" aria-label="Mobile Navigation">
+      <a href="./life-in-the-precinct.html">Life in the Precinct</a>
+      <a href="./residences.html">Residences</a>
+      <a href="./penthouse-collection.html">Penthouse Collection</a>
+      <a href="./ownership-yield.html">Ownership &amp; Yield</a>
+    </nav>
+    <div>
+      <a href="#show-apartment-visit" class="btn-pill btn-copper-solid">Book Viewing</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- Connect: Full-Bleed Diagonal Polygon-Wipe Hero -->
+    <section class="hero-fullbleed" aria-label="Atelier 44 Residences Arrival">
+      <div class="hero-media-frame" data-gsap="hero-wipe">
+        <img
+          src="./images/hero-precinct-dusk.jpg"
+          alt="Atelier 44 Residences architectural travertine facade glowing above the urban-coastal piazza at dusk"
+          data-gsap="hero-ken-burns"
+        />
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+      <div class="container hero-content">
+        <p class="type-micro text-copper-dark" data-gsap="reveal-text">Atelier 44 Residences</p>
+        <h1 class="type-hero text-alabaster mt-6" data-gsap="reveal-text">Effortless sanctuary at the centre of everything</h1>
+        <p class="type-body hero-subline" data-gsap="reveal-text">Eighty-four sunlit residences rising quietly above a walkable urban-coastal piazza.</p>
+        <div class="hero-actions" data-gsap="reveal-text">
+          <a href="#twenty-four-hours" class="btn-pill btn-primary-dark">Experience Precinct Living</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Identify: 24 Hours in the Precinct (Pinned 100vh Split Scrollytelling) -->
+    <section id="twenty-four-hours" class="precinct-day-section" aria-label="24 Hours in the Precinct">
+      <div class="precinct-day-stage" data-precinct-day>
+        <div class="container">
+          <div class="precinct-day-grid">
+            <div>
+              <p class="type-micro text-copper" data-gsap="reveal-text">24 Hours in the Precinct</p>
+              <h2 class="type-display text-ink mt-4" data-gsap="reveal-text">A rhythm shaped around your day</h2>
+
+              <div class="chapter-tabs" role="tablist" aria-label="Daily Precinct Chapters">
+                <button type="button" class="chapter-tab is-active" role="tab" aria-selected="true" data-chapter-tab="0">07:00</button>
+                <button type="button" class="chapter-tab" role="tab" aria-selected="false" data-chapter-tab="1">09:30</button>
+                <button type="button" class="chapter-tab" role="tab" aria-selected="false" data-chapter-tab="2">17:30</button>
+                <button type="button" class="chapter-tab" role="tab" aria-selected="false" data-chapter-tab="3">20:00</button>
+              </div>
+
+              <div class="chapter-narrative-box" data-chapter-narrative>
+                <p class="type-micro text-muted" data-chapter-time>07:00</p>
+                <h3 class="type-subhead text-ink mt-4" data-chapter-title>Espresso &amp; Gym</h3>
+                <p class="type-body text-muted mt-4 max-w-narrow" data-chapter-caption>Move from the lift straight into artisan coffee, lap-pool mornings, and sunlit studio training.</p>
+                <div class="mt-8">
+                  <a href="./life-in-the-precinct.html" class="link-editorial" data-chapter-link>Life in the Precinct</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="chapter-media-wrap" data-gsap="reveal-image">
+              <img
+                src="./images/chapter-espresso-gym.jpg"
+                alt="Sunlit artisan espresso bar and movement studio downstairs in the precinct"
+                class="chapter-slide-img is-active"
+                data-chapter-img="0"
+              />
+              <img
+                src="./images/chapter-work-booths.jpg"
+                alt="Acoustic fibre work booths in the sunlit resident workspace library"
+                class="chapter-slide-img"
+                data-chapter-img="1"
+              />
+              <img
+                src="./images/chapter-rooftop-sunset.jpg"
+                alt="Rooftop sky deck and lap pool at golden hour above the piazza"
+                class="chapter-slide-img"
+                data-chapter-img="2"
+              />
+              <img
+                src="./images/twilight-precinct-aerial.jpg"
+                alt="Secure twilight precinct silhouette with warm copper residential light"
+                class="chapter-slide-img"
+                data-chapter-img="3"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Differentiate: Full-Bleed Twilight Precinct Aerial + 4 Floating Glassmorphic Pills -->
+    <section class="twilight-banner" aria-label="Upstairs Calm, Downstairs Energy">
+      <div class="twilight-media" data-gsap="reveal-image">
+        <img
+          src="./images/twilight-precinct-aerial.jpg"
+          alt="Twilight aerial view of Atelier 44 Residences rising above the illuminated coastal ridge piazza"
+        />
+        <div class="twilight-scrim" aria-hidden="true"></div>
+      </div>
+      <div class="container twilight-inner">
+        <div>
+          <p class="type-micro text-copper-dark" data-gsap="reveal-text">Upstairs Calm, Downstairs Energy</p>
+          <h2 class="type-display text-alabaster mt-4 max-w-medium" data-gsap="reveal-text">Acoustic stillness above a living piazza</h2>
+          <p class="type-body text-alabaster mt-6 max-w-narrow" data-gsap="reveal-text">Private residential floors and a rooftop lap pool sit above artisan dining, wellness, and morning espresso.</p>
+        </div>
+        <div class="glass-pills-group" data-gsap="reveal-text" aria-label="Precinct Proximity and Continuity">
+          <span class="glass-pill">3 min Piazza</span>
+          <span class="glass-pill">8 min Business Hub</span>
+          <span class="glass-pill">12 min Airport</span>
+          <span class="glass-pill">100% Backup Power</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Explore: Interactive Building Elevation Level Picker -->
+    <section class="section-pad bg-base" aria-label="Vertical Living" data-elevation-picker>
+      <div class="container">
+        <div class="elevation-grid">
+          <div>
+            <p class="type-micro text-copper" data-gsap="reveal-text">Vertical Living</p>
+            <h2 class="type-display text-ink mt-4" data-gsap="reveal-text">Choose your light and elevation</h2>
+
+            <div class="level-selector-list" role="group" aria-label="Building Elevation Levels">
+              <button type="button" class="level-selector-btn is-active" data-level-btn="0" aria-pressed="true">
+                <span class="type-subhead">Garden Terrazas L1</span>
+                <span class="level-code">L1</span>
+              </button>
+              <button type="button" class="level-selector-btn" data-level-btn="1" aria-pressed="false">
+                <span class="type-subhead">Mid-Level Suites L2–L4</span>
+                <span class="level-code">L2–L4</span>
+              </button>
+              <button type="button" class="level-selector-btn" data-level-btn="2" aria-pressed="false">
+                <span class="type-subhead">Penthouse Collection L5</span>
+                <span class="level-code">L5</span>
+              </button>
+            </div>
+          </div>
+
+          <div>
+            <div class="elevation-visual-frame" data-gsap="reveal-image">
+              <img
+                src="./images/level-garden-terrace.jpg"
+                alt="Garden Terrazas Level 1 residence opening onto a planted travertine terrace"
+                data-level-img
+              />
+            </div>
+            <div class="elevation-meta" data-gsap="reveal-text">
+              <p class="type-micro text-copper" data-level-code>L1</p>
+              <p class="type-subhead text-ink" data-level-sun>Filtered morning sun across planted courtyards</p>
+              <p class="type-body text-muted max-w-narrow" data-level-caption>Deep private terraces open onto landscaped greenery with direct access to the pet courtyard and wellness lounge.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Validate: Clean Open Horizontal Hairline Walkability Strip -->
+    <section class="section-pad bg-surface" aria-label="Everything Within Reach">
+      <div class="container">
+        <p class="type-micro text-copper" data-gsap="reveal-text">Everything Within Reach</p>
+        <h2 class="type-display text-ink mt-4 max-w-medium" data-gsap="reveal-text">Measured in footsteps and short drives</h2>
+
+        <div class="hairline-strip hairline-strip-3" data-gsap="reveal-text">
+          <div class="strip-item">
+            <p class="type-micro text-copper">01 MIN WALK</p>
+            <p class="type-subhead text-ink">Coffee &amp; Co-Working</p>
+          </div>
+          <div class="strip-item">
+            <p class="type-micro text-copper">05 MIN DRIVE</p>
+            <p class="type-subhead text-ink">Beach &amp; Retail</p>
+          </div>
+          <div class="strip-item">
+            <p class="type-micro text-copper">15 MIN DRIVE</p>
+            <p class="type-subhead text-ink">International Airport</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Consider: Hardware-Accelerated Horizontal 70/30 Residence Carousel -->
+    <section class="section-pad bg-base" aria-label="The Residences" data-residence-carousel>
+      <div class="container">
+        <div class="carousel-header">
+          <div>
+            <p class="type-micro text-copper" data-gsap="reveal-text">The Residences</p>
+            <h2 class="type-display text-ink mt-4 max-w-medium" data-gsap="reveal-text">Designed for light, calm, and terrace flow</h2>
+          </div>
+          <div class="carousel-controls" data-gsap="reveal-text">
+            <span class="type-micro text-muted" data-carousel-counter>01 / 03</span>
+            <button type="button" class="carousel-btn" data-carousel-prev aria-label="Previous residence">&larr;</button>
+            <button type="button" class="carousel-btn" data-carousel-next aria-label="Next residence">&rarr;</button>
+          </div>
+        </div>
+
+        <div class="carousel-viewport">
+          <div class="carousel-track" data-carousel-track>
+            <article class="carousel-slide" data-carousel-slide>
+              <div class="carousel-photo" data-gsap="reveal-image">
+                <img src="./images/level-garden-terrace.jpg" alt="1-Bed Executive Suite with acoustic glazing and sheltered morning coffee balcony" />
+              </div>
+              <div class="carousel-spec">
+                <p class="type-micro text-copper">78 m² · From R2.65M</p>
+                <h3 class="type-subhead text-ink">1-Bed Executive Suite</h3>
+                <p class="type-body text-muted">Sunlit open-plan living with acoustic glazing, dedicated work alcove, and a sheltered morning coffee balcony.</p>
+                <div class="mt-4">
+                  <a href="./residences.html" class="link-editorial">Explore Residences</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="carousel-slide" data-carousel-slide>
+              <div class="carousel-photo">
+                <img src="./images/level-corner-suite.jpg" alt="2-Bed Corner Terrace apartment with dual-aspect light and sliding glass doors" />
+              </div>
+              <div class="carousel-spec">
+                <p class="type-micro text-copper">124 m² · From R4.45M</p>
+                <h3 class="type-subhead text-ink">2-Bed Corner Terrace</h3>
+                <p class="type-body text-muted">Dual-aspect corner light, quiet separated bedroom wings, and seamless sliding glass onto an outdoor dining terrace.</p>
+                <div class="mt-4">
+                  <a href="./residences.html" class="link-editorial">Explore Residences</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="carousel-slide" data-carousel-slide>
+              <div class="carousel-photo">
+                <img src="./images/level-sky-penthouse.jpg" alt="3-Bed Sky Penthouse with panoramic coastal terrace and travertine finishes" />
+              </div>
+              <div class="carousel-spec">
+                <p class="type-micro text-copper">240 m² · From R8.9M</p>
+                <h3 class="type-subhead text-ink">3-Bed Sky Penthouse</h3>
+                <p class="type-body text-muted">Direct lift entry, expansive coastal views, and single-level indoor-outdoor living with zero exterior upkeep.</p>
+                <div class="mt-4">
+                  <a href="./penthouse-collection.html" class="link-editorial">Explore the Penthouses</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="carousel-dots" role="tablist" aria-label="Select Residence Slide">
+          <button type="button" class="carousel-dot is-active" data-carousel-dot="0" aria-label="1-Bed Executive Suite" aria-current="true"></button>
+          <button type="button" class="carousel-dot" data-carousel-dot="1" aria-label="2-Bed Corner Terrace" aria-current="false"></button>
+          <button type="button" class="carousel-dot" data-carousel-dot="2" aria-label="3-Bed Sky Penthouse" aria-current="false"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sticky Curtain-Reveal Penthouse Footer Band -->
+    <div class="penthouse-curtain-wrap">
+      <section class="penthouse-curtain-band" aria-label="Penthouse Collection">
+        <div class="container">
+          <div class="penthouse-curtain-grid">
+            <div>
+              <p class="type-micro text-copper-dark" data-gsap="reveal-text">Penthouse Collection</p>
+              <h2 class="type-display text-alabaster mt-4" data-gsap="reveal-text">House-like scale without the garden upkeep</h2>
+              <p class="type-body text-dark-muted mt-6 max-w-narrow" data-gsap="reveal-text">Four crown-level residences offering private lift access, panoramic terraces, and serene coastal sunsets.</p>
+              <div class="mt-8" data-gsap="reveal-text">
+                <a href="./penthouse-collection.html" class="btn-pill btn-primary-dark">Explore the Penthouses</a>
+              </div>
+            </div>
+            <div class="penthouse-curtain-img" data-gsap="reveal-image">
+              <img src="./images/level-sky-penthouse.jpg" alt="Level 5 Sky Penthouse wrap-around coastal horizon terrace at sunset" />
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Reassure: Open 3-Pillar Hairline Strip -->
+    <section class="section-pad bg-surface" aria-label="Built for Certainty">
+      <div class="container">
+        <p class="type-micro text-copper" data-gsap="reveal-text">Built for Certainty</p>
+        <h2 class="type-display text-ink mt-4 max-w-medium" data-gsap="reveal-text">Quiet infrastructure that never interrupts your day</h2>
+
+        <div class="reassure-grid">
+          <article data-gsap="reveal-text">
+            <h3 class="type-subhead text-ink">Uninterrupted Power &amp; 48h Water</h3>
+            <p class="type-caption text-muted mt-4">Solar micro-grid and reserve water keep lifts, dual fibre, and home workspaces running without interruption.</p>
+          </article>
+          <article data-gsap="reveal-text">
+            <h3 class="type-subhead text-ink">Harmonious Letting &amp; Acoustic Governance</h3>
+            <p class="type-caption text-muted mt-4">Clear body corporate rules protect residential quietude, welcome small indoor pets, and support compliant letting.</p>
+          </article>
+          <article data-gsap="reveal-text">
+            <h3 class="type-subhead text-ink">2-Bay Basement Parking, Board/Bike Storerooms &amp; Biometrics</h3>
+            <p class="type-caption text-muted mt-4">License-plate basement access, two dedicated bays, private gear storerooms, parcel cold storage, and lift-to-floor biometrics.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust: Split Portrait + Hairline Demand Snapshot -->
+    <section class="section-pad bg-base" aria-label="Lived Experience">
+      <div class="container">
+        <div class="trust-split">
+          <div class="trust-portrait" data-gsap="reveal-image">
+            <img src="./images/resident-portrait.jpg" alt="Nadia M., Architect and Level 3 Resident at Atelier 44 Residences" />
+          </div>
+          <div>
+            <p class="type-micro text-copper" data-gsap="reveal-text">Lived Experience</p>
+            <blockquote class="type-display text-ink mt-6" data-gsap="reveal-text">
+              &ldquo;I walk down for a flat white at seven, lead client calls on uninterrupted fibre, and lock up effortlessly on Fridays.&rdquo;
+            </blockquote>
+            <p class="type-micro text-muted mt-6" data-gsap="reveal-text">Nadia M. — Architect &amp; Level 3 Resident</p>
+
+            <div class="trust-demand-band" data-gsap="reveal-text">
+              <p class="type-micro text-copper">Precinct Leasing Desk</p>
+              <p class="type-subhead text-ink mt-4">96% average annual occupancy</p>
+              <p class="type-body text-muted mt-4 max-w-narrow">Sustained corporate and long-stay demand anchored by backup utilities, airport proximity, and on-site letting management.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Act: Full-Bleed Rooftop Banner + 4-Step One-Question-at-a-Time Show-Apartment Flow -->
+    <section id="show-apartment-visit" class="act-banner" aria-label="Private Show Apartment">
+      <div class="act-media" data-gsap="reveal-image">
+        <img src="./images/chapter-rooftop-sunset.jpg" alt="Atelier 44 rooftop lounge and lap pool glowing in warm coastal sunset light" />
+        <div class="act-scrim" aria-hidden="true"></div>
+      </div>
+      <div class="container act-grid">
+        <div>
+          <p class="type-micro text-copper-dark" data-gsap="reveal-text">Private Show Apartment</p>
+          <h2 class="type-display text-alabaster mt-4" data-gsap="reveal-text">Experience the quiet above the piazza</h2>
+          <p class="type-body text-surface mt-6 max-w-narrow" data-gsap="reveal-text">Share a few quick preferences so our advisor prepares the right residences for your visit.</p>
+        </div>
+
+        <div class="flow-stage" data-viewing-flow data-gsap="reveal-text">
+          <div class="flow-topbar">
+            <span class="type-micro text-copper-dark" data-flow-counter>01 / 04</span>
+            <button type="button" class="flow-back-btn" data-flow-back hidden>&larr; Back</button>
+          </div>
+          <div data-flow-body></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <p class="brand-mark text-alabaster">Atelier 44 Residences</p>
+          <p class="type-body text-dark-muted mt-4 max-w-narrow">Atelier 44 Residences — Eighty-four urban-coastal residences above a walkable piazza.</p>
+          <p class="type-caption text-dark-muted mt-6">Private show-apartment visits daily by appointment, 08:30–18:00.</p>
+        </div>
+        <div>
+          <p class="type-micro text-copper-dark">Explore</p>
+          <ul class="footer-links">
+            <li><a href="./life-in-the-precinct.html" class="type-caption">Life in the Precinct</a></li>
+            <li><a href="./residences.html" class="type-caption">Residences</a></li>
+            <li><a href="./penthouse-collection.html" class="type-caption">Penthouse Collection</a></li>
+            <li><a href="./ownership-yield.html" class="type-caption">Ownership &amp; Yield</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="type-micro text-copper-dark">Private Visit</p>
+          <div class="mt-4">
+            <a href="#show-apartment-visit" class="link-editorial">Book Viewing</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="type-micro-compact text-dark-muted">Atelier 44 Residences · Urban-Coastal Ridge Node</p>
+        <a href="./resident-concierge.html" class="type-micro-compact footer-utility-link">Resident Concierge &amp; Body Corporate Login</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
